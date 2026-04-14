@@ -26,5 +26,3 @@ This project is a browser-based landing page built with HTML, CSS, and JavaScrip
 
 - The website is fully static.
 - All assets are local and loaded directly from the project folder.
-
-<!-- Q3liZXJ5YW1pe2QzYWRfZHIwcF9mMHVuZF9naF9yM3AwX24wYjBkeV93NHNfaDNyM30= -->
